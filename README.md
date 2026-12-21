@@ -37,7 +37,7 @@
 - JavaScript
 - React.js
 
-#### 💜 Backend
+#### ⚡ Backend
 - Java
 - Spring Boot
 - REST APIs
