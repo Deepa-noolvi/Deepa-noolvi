@@ -8,7 +8,7 @@
 - 🎓 Electronics and Computer Engineering Graduate
 - 💻 Passionate about Full Stack Development
 - 🌱 Currently enhancing my skills in Java, Spring Boot, React.js, and MySQL
-- 🚀 Developed web applications including Job Notification Tracker, Weather App, LMS, and HireHub Job Portal
+- 🚀 Developed web applications including HireHub Job Portal, OTP based authetication system, Weather App and LMS
 - 📚 Interested in Backend Development, REST APIs, and Database Management
 - 📫 Reach me at: deepanoolvi987@gmail.com
 
