@@ -1,9 +1,16 @@
+
 <h1 align="center">Hi 👋, I'm Deepa Noolvi</h1>
 <h3 align="center">Electronics and Computer Engineering Graduate | Java Full Stack Developer</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-78A9FF?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-C69BFF?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-49C5B6?style=for-the-badge&logo=react&logoColor=white" />
+</p>
+
 ---
 
-### 👩‍💻 About Me
+<h3 align="left">👩‍💻 About Me</h3>
 
 - 🎓 Electronics and Computer Engineering Graduate
 - 💻 Passionate about Full Stack Development
@@ -14,7 +21,7 @@
 
 ---
 
-### 🛠️ Languages and Tools
+<h3 align="left">🛠️ Languages and Tools</h3>
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,html,css,javascript,react,nodejs,mysql,git,github,vscode" />
@@ -22,24 +29,24 @@
 
 ---
 
-### 💼 Technical Skills
+<h3 align="left">💼 Technical Skills</h3>
 
-#### Frontend
+#### <span>💠 Frontend</span>
 - HTML5
 - CSS3
 - JavaScript
 - React.js
 
-#### Backend
+#### 💜 Backend
 - Java
 - Spring Boot
 - REST APIs
 
-#### Database
+#### 🔹 Database
 - MySQL
 - Oracle SQL
 
-#### Tools
+#### ⚙️ Tools
 - Git
 - GitHub
 - VS Code
@@ -47,23 +54,23 @@
 
 ---
 
-### 🚀 Projects
+<h3 align="left">🚀 Projects</h3>
 
 #### 📌 HireHub Job Portal
 A full-stack job portal that connects job seekers and recruiters with features such as authentication, job posting, application management, and profile handling.
 
-#### 📌 OTP Authentication System
+#### 🔐 OTP Authentication System
 A user authentication application developed using Java, Spring Boot, and MySQL with OTP-based verification for secure user authentication.
 
-#### 📌 Learning Management System (LMS)
+#### 📚 Learning Management System (LMS)
 An educational platform for managing courses, lessons, and student progress with secure user authentication.
 
-#### 📌 Weather Application
+#### 🌦️ Weather Application
 A responsive web application that provides real-time weather updates using external APIs.
 
 ---
 
-### 📊 GitHub Stats
+<h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Deepa-noolvi&show_icons=true&theme=tokyonight" />
@@ -75,9 +82,9 @@ A responsive web application that provides real-time weather updates using exter
 
 ---
 
-### 🤝 Connect With Me
+<h3 align="center">🤝 Connect With Me</h3>
 
-<p align="left">
+<p align="center">
 <a href="https://www.linkedin.com/in/deepa-noolvi" target="blank">
 <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="linkedin" height="30" width="40" />
 </a>
@@ -85,4 +92,4 @@ A responsive web application that provides real-time weather updates using exter
 
 ---
 
-⭐ Explore my repositories and feel free to connect!                                                        
+<p align="center">⭐ Explore my repositories and feel free to connect!</p>
