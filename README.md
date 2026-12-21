@@ -85,4 +85,4 @@ A responsive web application that provides real-time weather updates using exter
 
 ---
 
-⭐ Explore my repositories and feel free to connect!                                                          this is my github bio dont delete or add anything to the content in this just make it attractive
+⭐ Explore my repositories and feel free to connect!                                                        
