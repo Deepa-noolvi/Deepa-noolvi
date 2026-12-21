@@ -52,11 +52,11 @@
 #### 📌 HireHub Job Portal
 A full-stack job portal that connects job seekers and recruiters with features such as authentication, job posting, application management, and profile handling.
 
+#### 📌 OTP Authentication System
+A user authentication application developed using Java, Spring Boot, and MySQL with OTP-based verification for secure user authentication.
+
 #### 📌 Learning Management System (LMS)
 An educational platform for managing courses, lessons, and student progress with secure user authentication.
-
-#### 📌 Job Notification Tracker
-AI-powered web application that tracks and organizes job opportunities from multiple sources.
 
 #### 📌 Weather Application
 A responsive web application that provides real-time weather updates using external APIs.
